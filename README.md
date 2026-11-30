@@ -202,8 +202,5 @@ I’m always open to discussing data projects and collaboration opportunities. F
 
 ---
 
-## 💬 Analytical Philosophy
 
-> **"Data beats emotions. Every business decision should start with 'What do the numbers say?'"**
-> – Avinash's adaptation of W. Edwards Deming's principle
 
