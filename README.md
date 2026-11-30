@@ -196,10 +196,9 @@ ALTER TASK BAL_UPDATE_TASK RESUME;
 
 I’m always open to discussing data projects and collaboration opportunities. Feel free to reach out:
 
-* **Email:** [masteravinashrai@gmail.com](mailto:masteravinashrai@gmail.com)
-* **LinkedIn:** [Avinash Analytics](https://www.linkedin.com/in/avinashanalytics/)
-* **HackerRank:** [AvinashAnalytics](https://www.hackerrank.com/AvinashAnalytics)
-* **Twitter (X):** [@AvinashAnalytiX](https://x.com/AvinashAnalytiX)
+* **Email:** [srikanthbhagyanagaraj@gmail.com](mailto:srikanthbhagyanagaraj@gmail.com)
+* **LinkedIn:** [Srikanth BN](https://www.linkedin.com/in/srikanth-b-n-9b4709288)
+
 
 ---
 
