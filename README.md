@@ -5,6 +5,7 @@
 ![AWS S3](https://img.shields.io/badge/AWS%20S3-Connected-green)  
 ![SQL](https://img.shields.io/badge/SQL-Fully%20Automated-orange)  
 ![Tasks](https://img.shields.io/badge/Tasks-Enabled-informational)
+[![Snowflake Northstar Badge](https://developerbadges.snowflake.com/9fbc70d2-9d64-4c0f-93b4-9bc75434b6a5#acc.bZOFjiTX)](https://developerbadges.snowflake.com/9fbc70d2-9d64-4c0f-93b4-9bc75434b6a5#acc.bZOFjiTX)
 
 ---
 
