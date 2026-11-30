@@ -1,4 +1,3 @@
-<img width="400" height="400" alt="1203f15f-2381-46dc-ab29-d7c5aef6aeac" src="https://github.com/user-attachments/assets/91985f3e-1951-4a4a-8007-e89a363dbe48" />
 # 🏦 End-to-End Snowflake Data Pipeline: Czech Banking Project  
 **Enterprise-Scale Cloud Data Engineering & Automation**
 
@@ -6,8 +5,7 @@
 ![AWS S3](https://img.shields.io/badge/AWS%20S3-Connected-green)  
 ![SQL](https://img.shields.io/badge/SQL-Fully%20Automated-orange)  
 ![Tasks](https://img.shields.io/badge/Tasks-Enabled-informational)
-[![Snowflake Northstar Badge](https://developerbadges.snowflake.com/9fbc70d2-9d64-4c0f-93b4-9bc75434b6a5#acc.bZOFjiTX)](https://developerbadges.snowflake.com/9fbc70d2-9d64-4c0f-93b4-9bc75434b6a5#acc.bZOFjiTX)
-
+[![Snowflake Northstar Badge] :  <img width="400" height="400" alt="1203f15f-2381-46dc-ab29-d7c5aef6aeac" src="https://github.com/user-attachments/assets/91985f3e-1951-4a4a-8007-e89a363dbe48" />
 ---
 
 ## 📌 Project Overview
